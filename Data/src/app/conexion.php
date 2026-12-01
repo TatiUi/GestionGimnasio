@@ -13,7 +13,16 @@ $container->set('base_datos', function(ContainerInterface $c) {
     ];
 
     #Creamos la cadena de conexión
-    $dsn = "mysql:host=$conf->host;dbname=$conf->database;charset=$conf->charset";
+    $dsn = "mysql:host=$conf->host;port=$conf->port;dbname=$conf->database;charset=$conf->charset";
+
+    if ($conf->ssl_ca !== '') {
+        if (!is_file($conf->ssl_ca) || !is_readable($conf->ssl_ca)) {
+            throw new RuntimeException('The configured database CA certificate is not readable.');
+        }
+
+        $opc[PDO::MYSQL_ATTR_SSL_CA] = $conf->ssl_ca;
+        $opc[PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT] = true;
+    }
 
     #Establecemos la conexión con la base de datos
     try {

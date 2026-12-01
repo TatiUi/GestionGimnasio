@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GestionGimnasio</string>
+    <string name="title_activity_main">GestionGimnasio</string>
+    <string name="package_name">com.gestiongimnasio.app</string>
+    <string name="custom_url_scheme">com.gestiongimnasio.app</string>
+</resources>

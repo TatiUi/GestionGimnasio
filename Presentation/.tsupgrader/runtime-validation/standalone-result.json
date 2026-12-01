@@ -1,0 +1,118 @@
+{
+  "planHash": "9e2251ac259d6d399c3e350de864661692f35d4e97c692804ceba7c3d87974f3",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-01T15:20:59.9070091Z",
+  "retryCount": 0,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 0,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "android-device-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm notice run presentation@0.0.0 build\r\nnpm notice run ng build --configuration android-device\r\n\u003E Building...\r\n\u221A Building...\r\nInitial chunk files | Names                       |  Raw size | Estimated transfer size\r\nmain-FK55S7FJ.js    | main                        | 644.63 kB |               143.19 kB\r\nstyles-WHIOVWWS.css | styles                      |  25.79 kB |                 4.95 kB\r\n\r\n                    | Initial total               | 670.42 kB |               148.14 kB\r\n\r\nLazy chunk files    | Names                       |  Raw size | Estimated transfer size\r\nchunk-Bo6sJHWP.js   | -                           | 505.21 kB |               134.24 kB\r\nchunk-MdRh7ByG.js   | html2canvas                 | 201.15 kB |                38.45 kB\r\nchunk-C-QkRAIm.js   | index-es                    | 158.49 kB |                46.91 kB\r\nchunk-BOgSAYpi.js   | -                           | 144.25 kB |                28.88 kB\r\nchunk-C3llNj0t.js   | -                           |  35.75 kB |                 8.80 kB\r\nchunk-D3CFWocc.js   | purify-es                   |  32.06 kB |                11.08 kB\r\nchunk-CyHzgKcB.js   | inscripciones-component     |  25.45 kB |                 6.17 kB\r\nchunk-B1xO4NFJ.js   | asistencias-component       |  25.36 kB |                 6.10 kB\r\nchunk-BYPAJkKx.js   | clases-component            |  23.20 kB |                 5.85 kB\r\nchunk-C4MSgzVn.js   | pagos-component             |  22.69 kB |                 5.79 kB\r\nchunk-BEcy3D1G.js   | membresias-component        |  21.66 kB |                 5.40 kB\r\nchunk-DEfspe7R.js   | usuarios-component          |  20.00 kB |                 5.17 kB\r\nchunk-BOFIiuSz.js   | planes-membresias-component |  16.36 kB |                 4.62 kB\r\nchunk-Dd7Eyllg.js   | roles-component             |  11.72 kB |                 3.79 kB\r\nchunk-B4s4L2Hd.js   | home-component              |   9.23 kB |                 2.67 kB\r\n...and 13 more lazy chunks files. Use \u0022--verbose\u0022 to show all the files.\r\n\r\nApplication bundle generation complete. [15.075 seconds] - 2026-12-01T15:20:44.987Z\r\n\r\n\u001B[33m\u25B2 \u001B[43;33m[\u001B[43;30mWARNING\u001B[43;33m]\u001B[0m \u001B[1mModule \u0027core-js/modules/es.promise.js\u0027 used by \u0027node_modules/canvg/lib/index.es.js\u0027 is not ESM\u001B[0m\r\n\r\n  CommonJS or AMD dependencies can cause optimization bailouts.\r\n  For more information see: \u001B[4mhttps://angular.dev/tools/cli/build#configuring-commonjs-dependencies\u001B[0m\r\n\r\n\r\n\u001B[33m\u25B2 \u001B[43;33m[\u001B[43;30mWARNING\u001B[43;33m]\u001B[0m \u001B[1mModule \u0027core-js/modules/es.string.match.js\u0027 used by \u0027node_modules/canvg/lib/index.es.js\u0027 is not ESM\u001B[0m\r\n\r\n  CommonJS or AMD dependencies can cause optimization bailouts.\r\n  For more information see: \u001B[4mhttps://angular.dev/tools/cli/build#configuring-commonjs-dependencies\u001B[0m\r\n\r\n\r\n\u001B[33m\u25B2 \u001B[43;33m[\u001B[43;30mWARNING\u001B[43;33m]\u001B[0m \u001B[1mModule \u0027core-js/modules/es.string.replace.js\u0027 used by \u0027node_modules/canvg/lib/index.es.js\u0027 is not ESM\u001B[0m\r\n\r\n  CommonJS or AMD dependencies can cause optimization bailouts.\r\n  For more information see: \u001B[4mhttps://angular.dev/tools/cli/build#configuring-commonjs-dependencies\u001B[0m\r\n\r\n\r\n\u001B[33m\u25B2 \u001B[43;33m[\u001B[43;30mWARNING\u001B[43;33m]\u001B[0m \u001B[1mModule \u0027core-js/modules/es.string.starts-with.js\u0027 used by \u0027node_modules/canvg/lib/index.es.js\u0027 is not ESM\u001B[0m\r\n\r\n  CommonJS or AMD dependencies can cause optimization bailouts.\r\n  For more information see: \u001B[4mhttps://angular.dev/tools/cli/build#configuring-commonjs-dependencies\u001B[0m\r\n\r\n\r\n\u001B[33m\u25B2 \u001B[43;33m[\u001B[43;30mWARNING\u001B[43;33m]\u001B[0m \u001B[1mModule \u0027core-js/modules/es.array.iterator.js\u0027 used by \u0027node_modules/canvg/lib/index.es.js\u0027 is not ESM\u001B[0m\r\n\r\n  CommonJS or AMD dependencies can cause optimization bailouts.\r\n  For more information see: \u001B[4mhttps://angular.dev/tools/cli/build#configuring-commonjs-dependencies\u001B[0m\r\n\r\n\r\n\u001B[33m\u25B2 \u001B[43;33m[\u001B[43;30mWARNING\u001B[43;33m]\u001B[0m \u001B[1mModule \u0027core-js/modules/web.dom-collections.iterator.js\u0027 used by \u0027node_modules/canvg/lib/index.es.js\u0027 is not ESM\u001B[0m\r\n\r\n  CommonJS or AMD dependencies can cause optimization bailouts.\r\n  For more information see: \u001B[4mhttps://angular.dev/tools/cli/build#configuring-commonjs-dependencies\u001B[0m\r\n\r\n\r\n\u001B[33m\u25B2 \u001B[43;\n\u2026[truncated]",
+        "durationMs": 19081
+      },
+      {
+        "name": "development-server-serves-home",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!doctype html\u003E\r\n\u003Chtml lang=\u0022en\u0022\u003E\r\n  \u003Chead\u003E\n    \u003Cscript type=\u0022module\u0022 src=\u0022/@vite/client\u0022\u003E\u003C/script\u003E\n\r\n    \u003Cmeta charset=\u0022utf-8\u0022/\u003E\r\n    \u003Ctitle\u003EPresentation\u003C/title\u003E\r\n    \u003Cbase href=\u0022/\u0022/\u003E\r\n    \u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\r\n    \u003Clink rel=\u0022icon\u0022 type=\u0022image/x-icon\u0022 href=\u0022favicon.ico\u0022/\u003E\r\n    \u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.googleapis.com\u0022/\u003E\r\n    \u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.gstatic.com\u0022 crossorigin=\u0022\u0022/\u003E\r\n    \u003Clink href=\u0022https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500\u0026amp;display=swap\u0022 rel=\u0022stylesheet\u0022/\u003E\r\n    \u003Clink href=\u0022https://fonts.googleapis.com/icon?family=Material\u002BSymbols\u002BOutlined\u0022 rel=\u0022stylesheet\u0022/\u003E\r\n  \u003Clink rel=\u0022stylesheet\u0022 href=\u0022styles.css\u0022\u003E\u003C/head\u003E\r\n  \u003Cbody\u003E\r\n    \u003Capp-root\u003E\u003C/app-root\u003E\r\n  \u003Cscript src=\u0022main.js\u0022 type=\u0022module\u0022\u003E\u003C/script\u003E\u003C/body\u003E\r\n\u003C/html\u003E\r\n",
+        "durationMs": 42
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": false,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 1,
+        "outputSample": "npm notice run presentation@0.0.0 test\r\nnpm notice run ng test --watch=false\r\n\u003E Building...\r\n\u221A Building...\r\nApplication bundle generation failed. [9.676 seconds] - 2026-12-01T15:20:59.414Z\r\n\r\n\u001B[31mX \u001B[41;31m[\u001B[41;97mERROR\u001B[41;31m]\u001B[0m \u001B[1mNo matching export in \u0022src/app/shared/helpers/interceptors/jwt-interceptor.ts\u0022 for import \u0022jwtInterceptorInterceptor\u0022\u001B[0m\r\n\r\n    src/app/shared/helpers/interceptors/jwt-interceptor.spec.ts:3:9:\r\n\u001B[37m      3 \u2502 import { \u001B[32mjwtInterceptorInterceptor\u001B[37m } from \u0027./jwt-interceptor\u0027;\r\n        \u2575          \u001B[32m~~~~~~~~~~~~~~~~~~~~~~~~~\u001B[0m\r\n\r\n\r\n\u001B[31mX \u001B[41;31m[\u001B[41;97mERROR\u001B[41;31m]\u001B[0m \u001B[1mNo matching export in \u0022src/app/shared/helpers/interceptors/refresh-interceptor.ts\u0022 for import \u0022refreshInterceptorInterceptor\u0022\u001B[0m\r\n\r\n    src/app/shared/helpers/interceptors/refresh-interceptor.spec.ts:3:9:\r\n\u001B[37m      3 \u2502 import { \u001B[32mrefreshInterceptorInterceptor\u001B[37m } from \u0027./refresh-interceptor\u0027;\r\n        \u2575          \u001B[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\u001B[0m\r\n\r\n\r\n\u001B[31mX \u001B[41;31m[\u001B[41;97mERROR\u001B[41;31m]\u001B[0m \u001B[1mTS2345: Argument of type \u0027MaybeSchemaPathTree\u003C\u0022Cancelada\u0022 | \u0022Activa\u0022 | \u0022Vencida\u0022 | undefined, Child\u003E\u0027 is not assignable to parameter of type \u0027SchemaPath\u003C\u0022Cancelada\u0022 | \u0022Activa\u0022 | \u0022Vencida\u0022, 1, Child\u003E\u0027.\r\n  Type \u0027undefined\u0027 is not assignable to type \u0027SchemaPath\u003C\u0022Cancelada\u0022 | \u0022Activa\u0022 | \u0022Vencida\u0022, 1, Child\u003E\u0027.\u001B[0m \u001B[1m\u001B[35m[plugin angular-compiler]\u001B[0m\r\n\r\n    C:/Users/Jeffry/Desktop/GestionGimnasio/Presentation/src/app/components/forms/frm-membresia/frm-membresia.spec.ts:90:17:\r\n\u001B[37m      90 \u2502         required(\u001B[32ms.estado\u001B[37m, {\r\n         \u2575                  \u001B[32m~~~~~~~~\u001B[0m\r\n\r\n\r\n\u001B[31mX \u001B[41;31m[\u001B[41;97mERROR\u001B[41;31m]\u001B[0m \u001B[1mTS2769: No overload matches this call.\r\n  Overload 1 of 2, \u0027(path: SchemaPath\u003C\u0022Cancelada\u0022 | \u0022Activa\u0022 | \u0022Vencida\u0022, 1, Child\u003E, config?: { when?: NoInfer\u003CLogicFn\u003C\u0022Cancelada\u0022 | \u0022Activa\u0022 | \u0022Vencida\u0022, boolean, Child\u003E\u003E | undefined; } | undefined): void\u0027, gave the following error.\r\n    Argument of type \u0027MaybeSchemaPathTree\u003C\u0022Cancelada\u0022 | \u0022Activa\u0022 | \u0022Vencida\u0022 | undefined, Child\u003E\u0027 is not assignable to parameter of type \u0027SchemaPath\u003C\u0022Cancelada\u0022 | \u0022Activa\u0022 | \u0022Vencida\u0022, 1, Child\u003E\u0027.\r\n      Type \u0027undefined\u0027 is not assignable to type \u0027SchemaPath\u003C\u0022Cancelada\u0022 | \u0022Activa\u0022 | \u0022Vencida\u0022, 1, Child\u003E\u0027.\r\n  Overload 2 of 2, \u0027(path: SchemaPath\u003C\u0022Cancelada\u0022 | \u0022Activa\u0022 | \u0022Vencida\u0022, 1, Child\u003E, logic?: NoInfer\u003CLogicFn\u003C\u0022Cancelada\u0022 | \u0022Activa\u0022 | \u0022Vencida\u0022, boolean, Child\u003E\u003E | undefined): void\u0027, gave the following error.\r\n    Argument of type \u0027MaybeSchemaPathTree\u003C\u0022Cancelada\u0022 | \u0022Activa\u0022 | \u0022Vencida\u0022 | undefined, Child\u003E\u0027 is not assignable to parameter of type \u0027SchemaPath\u003C\u0022Cancelada\u0022 | \u0022Activa\u0022 | \u0022Vencida\u0022, 1, Child\u003E\u0027.\r\n      Type \u0027undefined\u0027 is not assignable to type \u0027SchemaPath\u003C\u0022Cancelada\u0022 | \u0022Activa\u0022 | \u0022Vencida\u0022, 1, Child\u003E\u0027.\u001B[0m \u001B[1m\u001B[35m[plugin angular-compiler]\u001B[0m\r\n\r\n    C:/Users/Jeffry/Desktop/GestionGimnasio/Presentation/src/app/components/forms/frm-membresia/frm-membresia.spec.ts:99:17:\r\n\u001B[37m      99 \u2502         readonly(\u001B[32ms.estado\u001B[37m, () =\u003E this.isInfo);\r\n         \u2575                  \u001B[32m~~~~~~~~\u001B[0m\r\n\r\n\r\n\u001B[31mX \u001B[41;31m[\u001B[41;97mERROR\u001B[41;31m]\u001B[0m \u001B[1mTS2722: Cannot invoke an object which is possibly \u0027undefined\u0027.\u001B[0m \u001B[1m\u001B[35m[plugin angular-compiler]\u001B[0m\r\n\r\n    C:/Users/Jeffry/Desktop/GestionGimnasio/Presentation/src/app/components/forms/frm-membresia/frm-membresia.html:224:41:\r\n\u001B[37m      224 \u2502                 \u003Cmat-select [formField]=\u0022\u001B[32mfrmMembresia.estado\u001B[37m\u0022\u003E\r\n          \u2575                                          \u001B[32m~~~~~~~~~~~~~~~~~~~\u001B[0m\r\n\r\n  Error occurs in the template of component FrmMembresia.\r\n\r\n    C:/Users/Jeffry/Desktop/GestionGimnasio/Presentation/src/app/components/forms/frm-membresia/frm-membresia.spec.ts:33:17:\r\n\u001B[37m      33 \u2502     templateUrl: \u001B[32m\u0027./frm-membresia.html\u0027\u001B[37m,\r\n         \u2575                  \u001B[32m~~~~~~~~~~~~~~~~~~~~~~\u001B[0m\r\n\r\n\r\n\u001B[31mX \u001B[41;31m[\u001B[41;97mERROR\u001B[41;31m]\u001B[0m \u001B[1mTS2722: Cannot invoke an object which is possibly \u0027undefined\u0027.\u001B[0m \u001B[1m\u001B[35m[plugin angular-compiler]\u001B[0m\r\n\r\n    C:/Users/Jeffry/Desktop/GestionGimnasio/Presentation/src/app/components/forms/frm-membr\n\u2026[truncated]",
+        "durationMs": 14379,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 0,
+          "testsPassed": 0,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": true
+        }
+      }
+    ],
+    "executions": [
+      {
+        "source": "devServer",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "start",
+          "--",
+          "--host",
+          "127.0.0.1"
+        ],
+        "cwd": "C:\\Users\\Jeffry\\Desktop\\GestionGimnasio\\Presentation",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "android-device-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "build",
+          "--",
+          "--configuration",
+          "android-device"
+        ],
+        "cwd": "C:\\Users\\Jeffry\\Desktop\\GestionGimnasio\\Presentation",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "development-server-serves-home",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "start",
+          "--",
+          "--host",
+          "127.0.0.1"
+        ],
+        "cwd": "C:\\Users\\Jeffry\\Desktop\\GestionGimnasio\\Presentation",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "test",
+          "--",
+          "--watch=false"
+        ],
+        "cwd": "C:\\Users\\Jeffry\\Desktop\\GestionGimnasio\\Presentation",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      }
+    ]
+  }
+}

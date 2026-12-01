@@ -1,5 +1,8 @@
 import { Component, inject } from '@angular/core';
+import { BreakpointObserver } from '@angular/cdk/layout';
+import { toSignal } from '@angular/core/rxjs-interop';
 import { RouterLink, RouterOutlet } from '@angular/router';
+import { map } from 'rxjs';
 import { MatIconModule } from '@angular/material/icon';
 import { MatButtonModule } from '@angular/material/button';
 import { MatToolbarModule } from '@angular/material/toolbar';
@@ -31,6 +34,15 @@ import { Roles } from './shared/models/roles';
 export class App {
 
     protected readonly authService = inject(AuthService);
+
+    private readonly breakpointObserver = inject(BreakpointObserver);
+
+    protected readonly isMobile = toSignal(
+        this.breakpointObserver
+            .observe('(max-width: 767px)')
+            .pipe(map(({ matches }) => matches)),
+        { initialValue: false }
+    );
 
     menuItems = [
         {

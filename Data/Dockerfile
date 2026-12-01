@@ -1,5 +1,6 @@
 FROM php:8.5-apache
 WORKDIR /var/www/html
+EXPOSE 80
 
 RUN a2enmod rewrite 
 RUN a2enmod actions 
@@ -12,12 +13,14 @@ php -r "unlink('composer-setup.php');" && \
 mv composer.phar /usr/local/bin/composer
 
 COPY ./Data/composer.json .
-COPY ./Data/.env .
 
 RUN apt update && apt install -y zip
 RUN apt update && apt install -y git
 
 RUN composer install
+
+COPY ./Data/src ./src
+COPY ./Data/public ./public
 
 RUN composer dump-autoload
 

@@ -18,7 +18,7 @@ require __DIR__ . '/../../vendor/autoload.php';
 #::=>se usa para acceder a métodos estáticos de una clase
 $container = new Container();
 $dotenv = Dotenv\Dotenv::createImmutable('/var/www/html');
-$dotenv->load();
+$dotenv->safeLoad();
 
 AppFactory::setContainer($container);
 
@@ -47,21 +47,25 @@ function ($request, AuthorizationException $exception, bool $displayErrorDetails
 );
 
 $app->add(function (Request $request, RequestHandler $handler) use ($app): Response {
-    $allowedOrigin = $_ENV['CORS_ALLOWED_ORIGIN'] ?? 'http://localhost:4200';
+    $allowedOrigins = [
+        $_ENV['CORS_ALLOWED_ORIGIN'] ?? 'http://localhost:4200',
+        'http://localhost',
+    ];
     $origin = $request->getHeaderLine('Origin');
+    $isAllowedOrigin = in_array($origin, $allowedOrigins, true);
 
-    if ($request->getMethod() === 'OPTIONS' && $origin === $allowedOrigin) {
+    if ($request->getMethod() === 'OPTIONS' && $isAllowedOrigin) {
         $response = $app->getResponseFactory()->createResponse(204);
     } else {
         $response = $handler->handle($request);
     }
 
-    if ($origin !== $allowedOrigin) {
+    if (!$isAllowedOrigin) {
         return $response;
     }
 
     return $response
-        ->withHeader('Access-Control-Allow-Origin', $allowedOrigin)
+        ->withHeader('Access-Control-Allow-Origin', $origin)
         ->withHeader('Access-Control-Allow-Headers', 'Accept, Authorization, Content-Type, Origin, X-Requested-With')
         ->withHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, PATCH, DELETE, OPTIONS')
         ->withHeader('Access-Control-Allow-Credentials', 'true')

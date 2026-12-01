@@ -1,7 +1,7 @@
 <section class="flex flex-col h-screen w-full bg-slate-100">
 
     <mat-toolbar
-        class="h-16! bg-[#163a63]! text-white! flex justify-between items-center shrink-0">
+        class="h-16! bg-[#163a63]! text-white! flex justify-between items-center gap-2 px-2 sm:px-4 shrink-0">
 
         <button matIconButton
             class="text-white!"
@@ -14,13 +14,13 @@
 
         </button>
 
-        <span class="text-xl font-bold text-center">
+        <span class="flex-1 min-w-0 text-sm sm:text-xl font-bold text-center truncate">
 
             Sistema de Gestión de Gimnasios
 
         </span>
 
-        <div class="flex items-center mr-4">
+        <div class="flex items-center shrink-0 mr-0 sm:mr-4">
 
             <button mat-icon-button
                 [matMenuTriggerFor]="menu"
@@ -54,12 +54,12 @@
 
     </mat-toolbar>
 
-    <mat-sidenav-container class="flex-1 w-full min-h-0">
+    <mat-sidenav-container class="flex-1 w-full min-w-0 min-h-0">
 
         <mat-sidenav #sidenav
-            mode="side"
+            [mode]="isMobile() ? 'over' : 'side'"
             class="w-64! bg-[#e8eef5]! border-r border-slate-200"
-            [opened]="authService.isLoggedIn()">
+            [opened]="authService.isLoggedIn() && !isMobile()">
 
             <mat-nav-list class="p-2!">
 
@@ -100,6 +100,7 @@
 
                         <a mat-list-item
                             [routerLink]="item.route"
+                            (click)="isMobile() && sidenav.close()"
                             class="my-1 rounded-lg! hover:bg-blue-200!">
 
                             <mat-icon matListItemIcon
@@ -126,9 +127,9 @@
 
         </mat-sidenav>
 
-        <mat-sidenav-content class="bg-slate-100!">
+        <mat-sidenav-content class="bg-slate-100! min-w-0">
 
-            <main class="w-full min-h-full">
+            <main class="w-full min-w-0 min-h-full">
 
                 <router-outlet />
 
