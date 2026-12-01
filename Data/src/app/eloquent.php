@@ -8,15 +8,27 @@ $container->set('eloquent', function(ContainerInterface $c): Capsule {
     $config = $c->get('config_db'); #Obtiene la configuración de la base de datos desde el contenedor
     $capsule = new Capsule(); #Crea una nueva instancia de Capsule
 
+    $options = [];
+    if ($config->ssl_ca !== '') {
+        if (!is_file($config->ssl_ca) || !is_readable($config->ssl_ca)) {
+            throw new RuntimeException('The configured database CA certificate is not readable.');
+        }
+
+        $options[PDO::MYSQL_ATTR_SSL_CA] = $config->ssl_ca;
+        $options[PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT] = true;
+    }
+
     $capsule->addConnection([
         'driver' => 'mysql',
         'host' => $config->host,
+        'port' => $config->port,
         'database' => $config->database,
         'username' => $config->username,
         'password' => $config->password,
         'charset' => $config->charset,
         'collation' => 'utf8mb4_unicode_ci',
-        'prefix' => ''
+        'prefix' => '',
+        'options' => $options
     ]);
     $capsule->setAsGlobal(); #Establece la instancia de Capsule como global para que pueda ser utilizada en cualquier parte de la aplicación
     $capsule->bootEloquent(); #Inicia Eloquent ORM para que pueda ser utilizado en la aplicación
