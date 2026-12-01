@@ -1,4 +1,4 @@
 export const environment = {
     production: true,
-    'servidor': 'http://localhost:9090/api'
+    'servidor': 'https://gestion-gimnasio-business.onrender.com/api'
 };

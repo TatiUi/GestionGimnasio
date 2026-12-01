@@ -5,7 +5,7 @@ EXPOSE 80
 RUN a2enmod rewrite 
 RUN a2enmod actions 
 
-COPY --from=composer/composer:2-bin /composer /usr/local/bin/composer
+COPY --from=composer:2 /usr/bin/composer /usr/local/bin/composer
 
 COPY ./Business/composer.json .
 
