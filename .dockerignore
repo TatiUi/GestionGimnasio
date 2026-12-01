@@ -7,6 +7,5 @@ db_password.txt
 mysql/
 db_dump/
 Presentation/
-CitasMedicas/
 **/vendor/
 **/node_modules/

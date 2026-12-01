@@ -38,6 +38,7 @@ Set these environment variables on the Business API service:
 - `API_DATA`: the Data API's public HTTPS URL ending in `/api`
 - `DATA_API_KEY`: the same secret used by the Data API service
 - `KEY`: a separate, strong JWT signing secret
+- `CORS_ALLOWED_ORIGIN`: the public URL of the Presentation static site, without a trailing slash
 - `PORT`: `80`
 
 Keep all secret values in Render's environment settings or secret files. Do not
@@ -45,9 +46,22 @@ commit them or put them in the Android application. The local Compose setup
 uses the matching `DATA_API_KEY` value in the ignored `Data/.env` and
 `Business/.env` files.
 
-After Render creates the Business API URL, set that URL as the Android
-environment's API base URL, ending in `/api`, then rebuild and sync the Android
-app.
+## Presentation web site
+
+Create a Render Static Site from the same repository with:
+
+- Root Directory: `Presentation`
+- Build Command: `npm ci && npm run build`
+- Publish Directory: `dist/presentation/browser`
+- Rewrite rule: `/*` to `/index.html` with status `200`
+
+The production Angular environment points to the Business API URL ending in
+`/api`. After Render creates the static site, set its public URL as
+`CORS_ALLOWED_ORIGIN` on the Business API service, without a trailing slash,
+then save and deploy Business again.
+
+For Android, the device environment also points to the Business API URL ending
+in `/api`; rebuild and sync the Android app after changing it.
 
 Free Render services can sleep when idle and take time to wake up. Aiven trial
 services use trial credits and may be powered off when the trial ends.
