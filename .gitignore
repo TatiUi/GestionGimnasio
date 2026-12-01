@@ -14,5 +14,6 @@ dist/
 # Credenciales
 .env
 .env.*
-!.env.example
 db_password.txt
+!/Business/.env.example
+!/Data/.env.example

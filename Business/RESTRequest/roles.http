@@ -1,6 +1,6 @@
 @host = http://localhost:9090/api
 @uri = {{host}}/roles
-@token = eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnZXN0aW9uLWdpbW5hc2lvLWJ1c2luZXNzIiwiaWF0IjoxNzk0MTYyMDAyLCJleHAiOjE3OTQxNjU2MDIsInN1YiI6MSwiY29ycmVvX2VsZWN0cm9uaWNvIjoiZGFuaWVsLmNhc3Ryb0BnbWFpbC5jb20iLCJyb2xfaWQiOjF9.Xq51q-TgMJKT4Yuo9s9kAwc6GFSQipFfKb_MOD-kHGs
+@token = eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnZXN0aW9uLWdpbW5hc2lvLWJ1c2luZXNzIiwiaWF0IjoxNzk2MTU1MjQ5LCJleHAiOjE3OTYxNTg4NDksInN1YiI6MSwiY29ycmVvX2VsZWN0cm9uaWNvIjoiZGFuaWVsLmNhc3Ryb0BnbWFpbC5jb20iLCJyb2xfaWQiOjF9.SHZJ--9WNLUau1IaO8xzfUXJmUm0zOgolyhwoWjhD3U
 
 GET {{uri}}
 Authorization: Bearer {{token}}
@@ -15,7 +15,7 @@ Authorization: Bearer {{token}}
 Content-Type: application/json
 
 {
-    "nombre": "Recepcionista"
+    "nombre": ""
 }
 ###
 

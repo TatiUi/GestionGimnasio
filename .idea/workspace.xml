@@ -6,7 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="50ceef73-6483-4b92-9410-667bbfa7fcae" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/Business/src/app/App.php" beforeDir="false" afterPath="$PROJECT_DIR$/Business/src/app/App.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CitasMedicas/.env.prod" beforeDir="false" afterPath="$PROJECT_DIR$/CitasMedicas/.env.prod" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Presentation/angular.json" beforeDir="false" afterPath="$PROJECT_DIR$/Presentation/angular.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Presentation/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/Presentation/package-lock.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Presentation/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/Presentation/package.json" afterDir="false" />

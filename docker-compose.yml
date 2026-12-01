@@ -48,13 +48,16 @@ services:
     depends_on:
       - webdatos
 
-  #webpresentacion:
-    #container_name: web_presentacion
-    #build:
-    #  context: ./Presentation
-    #  dockerfile: Dockerfile
-    #ports:
-    #  - 4200:80
+  webpresentacion:
+    container_name: gimnasio_presentacion
+    build:
+      context: ./Presentation
+      dockerfile: Dockerfile
+    ports:
+      - 4200:80
+    depends_on:
+      - webnegocio
+
 secrets:
   db_password:
     file: ./db_password.txt

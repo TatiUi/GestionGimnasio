@@ -229,6 +229,7 @@ INSERT INTO roles (nombre) VALUES
     ('Entrenador'),
     ('Cliente');
 
+--Contraseña para el usuario administrador: Admin1234$ 
 INSERT INTO usuarios
     (rol_id, nombre, apellido, cedula, correo_electronico, telefono, password)
 VALUES
