@@ -14,8 +14,8 @@ $container->set('eloquent', function(ContainerInterface $c): Capsule {
             throw new RuntimeException('The configured database CA certificate is not readable.');
         }
 
-        $options[PDO::MYSQL_ATTR_SSL_CA] = $config->ssl_ca;
-        $options[PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT] = true;
+        $options[\Pdo\Mysql::ATTR_SSL_CA] = $config->ssl_ca;
+        $options[\Pdo\Mysql::ATTR_SSL_VERIFY_SERVER_CERT] = true;
     }
 
     $capsule->addConnection([
