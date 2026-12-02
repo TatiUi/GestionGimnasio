@@ -1,4 +1,8 @@
 FROM php:8.5-apache
+
+RUN groupadd -f -g 1000 render-secrets \
+    && usermod -aG "$(getent group 1000 | cut -d: -f1)" www-data
+
 WORKDIR /var/www/html
 EXPOSE 80
 
